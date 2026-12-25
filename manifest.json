@@ -23,7 +23,7 @@
           {
             "link": "/posts/rule_of_3.html",
             "title": "My Rule of 3",
-            "publish_date": "2026-10-12",
+            "publish_date": "2026-12-25",
             "excerpt": "Distilling learning into 3 points."
           },
           {
@@ -153,7 +153,7 @@
       "template": "post",
       "args": {
         "title": "My Rule of 3",
-        "publish_date": "2026-10-12",
+        "publish_date": "2026-12-25",
         "description": "Distilling learning into 3 points.",
         "markdown": "./posts/2026_10_10_rule_of_3.md"
       }
