@@ -14,34 +14,18 @@
       "content_type": "text/css; charset=utf-8"
     },
     "/": {
-      "template": "index",
-      "args": {
-        "latest": [
-          {
-            "link": "/posts/winter-reading-list.html",
-            "title": "Your Winter Reading List: Keeping it Simple",
-            "publish_date": "2026-02-16",
-            "excerpt": "Simplicity in engineering practices and a curated winter reading list."
-          },
-          {
-            "link": "/posts/static-analysis-fun-profit.html",
-            "title": "Static Analysis for Fun and Profit - Part 1",
-            "publish_date": "2025-07-14",
-            "excerpt": "Building static analysis tools at Justworks and the impact they had on our engineering organization."
-          },
-          {
-            "link": "/posts/smolblog.html",
-            "title": "Smolblog",
-            "publish_date": "2024-11-10",
-            "excerpt": "The smallest webserver around Go templates powering my site."
-          }
-        ]
-      }
+      "template": "index"
     },
     "/posts.html": {
       "template": "allPosts",
       "args": {
         "posts": [
+          {
+            "link": "/posts/rule_of_3.html",
+            "title": "My Rule of 3",
+            "publish_date": "2026-10-12",
+            "excerpt": "Distilling learning into 3 points."
+          },
           {
             "link": "/posts/winter-reading-list.html",
             "title": "Your Winter Reading List: Keeping it Simple",
@@ -163,6 +147,15 @@
         "publish_date": "2021-09-14",
         "description": "Using the httptest package to gain confidence in our HTTP handlers.",
         "markdown": "./posts/2021_09_14_using_httptest_package_golang.md"
+      }
+    },
+    "/posts/rule_of_3.html": {
+      "template": "post",
+      "args": {
+        "title": "My Rule of 3",
+        "publish_date": "2026-10-12",
+        "description": "Distilling learning into 3 points.",
+        "markdown": "./posts/2026_10_10_rule_of_3.md"
       }
     },
     "/projects.html": {
